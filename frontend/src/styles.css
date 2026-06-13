@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 48px 16px;
+}
+
+.notes-panel {
+  width: 100%;
+  max-width: 640px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+h1 {
+  margin: 0;
+  text-align: center;
+}
+
+.subtitle {
+  margin: 8px 0 24px;
+  text-align: center;
+  color: #6b7280;
+}
+
+.note-form {
+  display: flex;
+  gap: 10px;
+}
+
+.note-form input {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+button {
+  padding: 12px 16px;
+  font-size: 16px;
+  color: white;
+  background: #2563eb;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.message {
+  margin: 16px 0 0;
+  color: #2563eb;
+}
+
+.notes-list {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+}
+
+.notes-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  background: #f9fafb;
+}
+
+.notes-list span {
+  overflow-wrap: anywhere;
+}
+
+.notes-list button {
+  background: #dc2626;
+}
+
+.notes-list button:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 520px) {
+  .note-form {
+    flex-direction: column;
+  }
+
+  .notes-list li {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
